@@ -1,0 +1,242 @@
+body{
+
+  margin: 0px;
+  scroll-behavior: smooth;
+  font-family:'Courier New', Courier, monospace;
+}
+
+header{
+
+  background-color: #d50ef0;
+}
+
+#titulo{
+
+  margin: 0px;
+  text-align:center ;
+}
+
+#secao_1{
+
+  align-items: center;
+  background-color: #a20dc7;
+  background-image: linear-gradient(to bottom, #a20dc7, #2633ec);
+  color: #11111105;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0px;
+}
+
+#titulo_2{
+
+  font-size:3.5vw ;
+  text-align: center;
+}
+
+
+#img1{
+
+  border-radius:100px ;
+  box-shadow: 4px 8px 16px 20px rgb(24, 23, 23);
+  width: 100%;
+  height: auto;
+}
+
+#secao_2{
+
+  align-items: center;
+  background-color: #940b0b;
+  background-image: linear-gradient(to bottom, #940b0b, #100cd6);
+  color: #000000;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0px;
+}
+
+#img2{
+
+  border-radius:100px ;
+  box-shadow: 2px 2px 20px 2px red;
+  width: 120%;
+  height: auto;
+}
+
+#titulo_3{
+
+  text-align:center ;
+  font-size:3.5vw ;
+}
+
+#secao_3{
+
+  background-color: #0f0697;
+  background-image: linear-gradient(to bottom, #0f0697, #dfd2d2);
+  color: #000000;
+  text-align:center ;
+}
+
+#secao_3_1{
+
+  align-items: center;
+  display: flex;
+  justify-content: space-evenly;
+  margin: auto;
+}
+
+#titulo_4{
+
+  font-size:3.5vw ;
+  margin: 0;
+}
+
+#titulo_4_1, #titulo_4_2, #titulo_4_3{
+
+  font-size: 1.5vw;
+  margin: 0px;
+}
+
+#img3{
+
+  border-radius: 190px;
+  box-shadow: 2px 2px 20px 2px red;
+  width: 80%;
+  height: auto;
+}
+
+#secao_4{
+
+  display: flex;
+  justify-content: center;
+}
+
+#img4{
+
+  border-radius: 130vw;
+  box-shadow: 2px 2px 20px 2px red;
+  width: 100%;
+  height: auto;
+}
+
+#menu_secundario{
+
+  display: flex;
+  justify-content:space-evenly ;
+}
+
+#secao_5{
+
+  align-items: center;
+  color: darkblue;
+  display: flex;
+  flex-direction:column;
+  margin: 0px;
+}
+
+#secao_6{
+
+  align-items: center;
+  color:crimson;
+  display: flex;
+  flex-direction: column ;
+  margin: 0px;
+}
+
+#titulo_5, #titulo_6{
+
+  font-size: 1.5vw;
+}
+
+#p1{
+
+  font-size:1.3vw ;
+  text-align: justify;
+}
+
+#p2, #p3, #p4, #p5, #p6, #p7{
+
+  font-size:1vw ;
+}
+/* Daqui para baixo é o uso de media query, que é responsável por otimizar a exibição para tamanhos de telas diferentes */
+
+/* Tela com largura de até 440 pixels (iphone 14/15/16/17/18 PRO MAX) quando o aparelho está na vertical / portrait */
+
+/* Não serão mudadas todas as características, somentes aquelas influenciadas pelo tamanho da tela */
+
+
+@media screen and (max-width: 440px) and (orientation: portrait) {
+
+  #menu_secundario{
+
+    flex-direction:column ;
+  }
+
+  #secao_1{
+
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  #titulo_2{
+
+    font-size:5.1vw ;
+  }
+
+  #img1{
+
+    width:350px ;
+  }
+
+  #secao_2{
+
+    flex-direction:column-reverse ;
+    text-align: center;
+  }
+
+  #img2{
+
+    width:290px ;
+  }
+
+  #titulo_3{
+
+    font-size:5.2vw ;
+  }
+
+  #secao_3_1{
+
+    flex-direction:column ;
+  }
+
+  #titulo_4{
+
+    font-size:5.3vw ;
+    margin-bottom:22px ;
+  }
+
+  #titulo_4_1, #titulo_4_2, #titulo_4_3{
+
+    font-size:5.6vw ;
+    margin-bottom:23px ;
+  }
+
+  #img3{
+
+    width: 300px ;
+  }
+
+  #img4{
+
+    width:400px ;
+  }
+
+  #titulo_5, #titulo_6{
+
+    font-size: 5.4vw;
+  }
+
+  #p1, #p2, #p3, #p4, #p5, #p6, #p7{
+
+    font-size:4.1vw ;
+  }
+
+}

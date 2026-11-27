@@ -1,15 +1,66 @@
-#paragrafo{
+#paragrafo1{
 
-text-transform: uppercase;
-
-font-size: 3em;
-color: lightgray;
-font-family: Lucida Console;
-text-indent: 1.2em;
-text-shadow: 1px 1px 1px red;
-text-decoration-line: underline;
-text-decoration-style: solid;
-text-decoration-color: blue;
-text-decoration-thickness: 0.2em;
+font-size: 1.5em;
+color:aliceblue;
+font-family: "arial";
+text-align: center;
+text-transform: capitalize;
 
 }
+
+#paragrafo2{
+
+font-size: 1.9em;
+color: aliceblue;
+font-family: "coureir new";
+text-align: left;
+text-transform: uppercase;
+}
+
+#paragrafo3{
+
+font-size: 1.9em;
+color: aliceblue;
+font-family: "verdana";
+text-align: right;
+text-transform: lowercase;
+}
+
+#regua1{
+
+border: solid blue;
+}
+
+#regua2{
+    border: darkorange;
+}
+
+#regua3{
+    border: dashed crimson;
+}
+
+#pr1{
+
+color:purple
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
